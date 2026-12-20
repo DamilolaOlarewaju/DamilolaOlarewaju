@@ -2,6 +2,8 @@
 
 # Hi, I'm Damilola Olarewaju 👋
 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1400&color=2DD4BF&center=true&vCenter=true&width=650&height=55&lines=Software+Developer+%26+CS+Student;Founder+of+CodeWithDami+Academy;OpenAI+Codex+Ambassador;Building+Web%2C+Android+%26+AI+Projects" alt="Software developer and CS student; founder of CodeWithDami Academy; Codex Ambassador; building web, Android and AI projects" />
+
 **Software Developer · Computer Science Student · Coding Educator**
 
 🏆 3rd Place — OpenAI × Andela Codex Accelerator 2026 · Codex Ambassador

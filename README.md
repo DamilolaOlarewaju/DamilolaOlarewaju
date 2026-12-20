@@ -1,79 +1,93 @@
 <div align="center">
 
-# Hi, I'm Damilola Olarewaju 👋
+# ![Damilola Olarewaju — Software Developer and Coding Educator](./assets/profile-header.svg)
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1400&color=2DD4BF&center=true&vCenter=true&width=650&height=55&lines=Software+Developer+%26+CS+Student;Founder+of+CodeWithDami+Academy;OpenAI+Codex+Ambassador;Building+Web%2C+Android+%26+AI+Projects" alt="Software developer and CS student; founder of CodeWithDami Academy; Codex Ambassador; building web, Android and AI projects" />
 
-**Software Developer · Computer Science Student · Coding Educator**
+[![Codex Accelerator: 3rd Place](https://img.shields.io/badge/2026_Codex_Accelerator-3rd_Place-CD7F32?style=flat-square)](https://github.com/DamilolaOlarewaju/opportunitygap)
+[![Harvard CS50P](https://img.shields.io/badge/Harvard_CS50P-Certificate-A51C30?style=flat-square)](https://cs50.harvard.edu/certificates/8c1172d1-a9c9-41be-ac67-d5a30de7b9b5)
 
-🏆 3rd Place — OpenAI × Andela Codex Accelerator 2026 · Codex Ambassador
-
-I build useful web applications and Python tools, teach coding, and explore how AI can solve real problems.
-
-Lagos, Nigeria · B.Sc. Computer Science, Miva Open University
+I build responsive websites, Python applications and AI-enabled prototypes.<br>
+**Open to junior software development roles, internships and freelance projects.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-me-tau-flax.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damilola-olarewaju-)
-[![CodeWithDami Academy](https://img.shields.io/badge/CodeWithDami_Academy-14B8A6?style=for-the-badge)](https://codewithdami.base44.app/)
+[![CodeWithDami Academy](https://img.shields.io/badge/Academy-0F766E?style=for-the-badge)](https://codewithdami.base44.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damiola09054@gmail.com)
 
 </div>
 
 ---
 
+## 👋 About me
+
+I'm a software developer and B.Sc. Computer Science student at **Miva Open University**, based in Lagos, Nigeria. My work spans frontend development, Python-backed services and AI prototypes. I value readable code, accessible interfaces, reproducible testing and practical solutions.
+
+I'm also the founder of **CodeWithDami Academy**, a former AKD Academy partner instructor, and a Codex Ambassador. Teaching has strengthened how I communicate complex technical ideas, break down problems and provide feedback. My long-term direction is AI/ML engineering.
+
 ## 🏆 Achievements & credentials
 
-| Milestone | Details |
-| --- | --- |
-| **🥉 OpenAI × Andela Codex Accelerator** | Third-place winner, October 2026, for [OpportunityGap](https://github.com/DamilolaOlarewaju/opportunitygap). |
-| **Codex Ambassador** | Developer community participation and technical advocacy. |
-| **Harvard CS50P** | Completed CS50's Introduction to Programming with Python, December 2026, including nine problem sets and a final project. [View certificate](https://cs50.harvard.edu/certificates/8c1172d1-a9c9-41be-ac67-d5a30de7b9b5). |
-| **Founder, CodeWithDami Academy** | Coding educator since 2025, helping young learners develop programming skills through practical projects. |
-
-## About me
-
-I'm a Lagos-based developer and B.Sc. Computer Science student at Miva Open University. I enjoy building responsive interfaces, Python-backed applications and AI-enabled prototypes, with an emphasis on clear documentation, testing and practical use.
-
-As the founder of **CodeWithDami Academy** and a former AKD Academy partner instructor, I've taught beginner learners and helped them turn programming concepts into working projects. My long-term focus is AI and machine learning engineering.
-
-I'm open to **junior software development roles, internships, freelance projects and collaborations** — in Lagos or remotely.
-
-## 🚀 Selected work
-
-### [OpportunityGap](https://github.com/DamilolaOlarewaju/opportunitygap) — Award-winning capstone
-
-A student-focused proof of concept that connects internship requirements to CV and project evidence, distinguishes explicit skills gaps from missing information, and recommends practical next steps. It includes a reproducible guided demo, automated unit and browser tests, and a documented experimental AI integration.
-
-`Next.js` · `React` · `TypeScript` · `Playwright` · `OpenAI Codex`
-
-### [FlowPilot](https://flowpilot-dami.vercel.app) — SaaS landing page
-
-A responsive frontend portfolio project focused on clear product messaging, reusable UI components and a strong conversion path.
-
-`Next.js` · `React` · `Tailwind CSS` · `Vercel`
-
-### [Academy Manager](https://github.com/DamilolaOlarewaju/academy-manager) — Full-stack MVP
-
-A teaching portal for lesson planning, project submissions and feedback, with separate teacher, student and parent roles. Includes server-side access control and an automated API test suite. Demonstrated with fictional data.
-
-`Python` · `FastAPI` · `SQLite` · `JavaScript`
-
-### [CodeWithDami Academy](https://codewithdami.base44.app/) — Education platform
-
-My coding academy and website, offering project-based instruction in Scratch, web development, Python, game development and introductory AI, with certificate verification.
-
-### More projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [MindClone](https://github.com/DamilolaOlarewaju/mindclone) | Personal knowledge assistant using retrieval-augmented generation (RAG). | Next.js, Supabase, pgvector, Gemini |
-| [StudyBudy](https://github.com/DamilolaOlarewaju/StudyBudy) | Android study support and AI tutor prototype for Miva students. | Kotlin, Jetpack Compose, Room, Gemini |
-| [CINEPULSE](https://github.com/DamilolaOlarewaju/CINEPULSE) | Interactive cinema discovery dashboard using sample data and a local watchlist. | HTML, CSS, JavaScript |
-| [Personal Portfolio & Task Planner](https://github.com/DamilolaOlarewaju/Portfolio_me) | Responsive portfolio and JavaScript coursework planner. | HTML, CSS, JavaScript, Vercel |
+- **Third place — OpenAI × Andela Codex Accelerator (October 2026).** Recognised for [OpportunityGap](https://github.com/DamilolaOlarewaju/opportunitygap), my student internship-readiness capstone.
+- **Codex Ambassador.** Developer community participation and technical advocacy.
+- **CS50's Introduction to Programming with Python (December 2026).** Completed Harvard's CS50P course, including nine problem sets and a final project. [Verify course certificate](https://cs50.harvard.edu/certificates/8c1172d1-a9c9-41be-ac67-d5a30de7b9b5).
+- **Founder — CodeWithDami Academy (2025–present).** Project-based coding education for young learners across web development, Python, Scratch, game development and introductory AI.
 
 ---
 
-## 🛠️ Technologies
+## 🚀 Featured projects
+
+### 🥉 [OpportunityGap](https://github.com/DamilolaOlarewaju/opportunitygap)
+
+**Award-winning capstone · Internship readiness**
+
+Helps students compare internship requirements against CV and project evidence, distinguish explicit skill gaps from missing information, and choose a practical next step without overstating their qualifications.
+
+- Reproducible guided demo and documented experimental OpenAI integration.
+- Documented suite with 13 named product/provider/route test cases and four passing production browser checks; lint, type checking and production build also passed in the October 2026 validation.
+- [Repository](https://github.com/DamilolaOlarewaju/opportunitygap) · [Validation evidence](https://github.com/DamilolaOlarewaju/opportunitygap/blob/main/VALIDATION.md)
+
+`Next.js` · `React` · `TypeScript` · `Playwright` · `OpenAI Codex`
+
+### [FlowPilot](https://flowpilot-dami.vercel.app)
+
+**Frontend · Responsive SaaS marketing website**
+
+A polished portfolio project presenting a software product through reusable React components, consistent visual hierarchy and clear calls to action.
+
+[Live website](https://flowpilot-dami.vercel.app)
+
+`Next.js` · `React` · `Tailwind CSS` · `Vercel`
+
+### [Academy Manager](https://github.com/DamilolaOlarewaju/academy-manager)
+
+**Full-stack · Education portal MVP**
+
+Teacher, student and parent workflows for lesson planning, project submissions and feedback. Includes server-side role enforcement, student data isolation and automated API tests. Uses fictional demo data.
+
+[Repository](https://github.com/DamilolaOlarewaju/academy-manager) · [Architecture](https://github.com/DamilolaOlarewaju/academy-manager/blob/main/docs/ARCHITECTURE.md)
+
+`Python` · `FastAPI` · `SQLite` · `JavaScript`
+
+### [CodeWithDami Academy](https://codewithdami.base44.app/)
+
+**Education platform · Founder project**
+
+My coding academy's public website, showcasing practical courses and supporting certificate verification for learners.
+
+[Visit academy](https://codewithdami.base44.app/)
+
+### More open-source portfolio work
+
+- **[MindClone](https://github.com/DamilolaOlarewaju/mindclone)** — Personal knowledge assistant with retrieval-augmented generation, Gemini and Supabase pgvector.
+- **[StudyBudy](https://github.com/DamilolaOlarewaju/StudyBudy)** — Android academic tutor prototype using Kotlin, Jetpack Compose and Room.
+- **[CINEPULSE](https://github.com/DamilolaOlarewaju/CINEPULSE)** — Cinema discovery dashboard using JavaScript, sample data and local storage.
+- **[Portfolio & Task Planner](https://github.com/DamilolaOlarewaju/Portfolio_me)** — Responsive personal website with a coursework planner.
+
+[Explore all my public repositories](https://github.com/DamilolaOlarewaju?tab=repositories)
+
+---
+
+## 🛠️ Technical toolkit
 
 **Languages & frontend**
 
@@ -94,29 +108,32 @@ My coding academy and website, offering project-based instruction in Scratch, we
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-**Other tools & project experience**
+**Development, testing & platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
-These are technologies used in projects or areas of active learning, not proficiency ratings.
+Technologies used in my projects or areas of active learning.
 
-## Currently learning
+## 📚 Learning roadmap
 
-- Computer science fundamentals, algorithms and data structures; next learning goal: CS50x.
-- AI/ML engineering, retrieval-augmented generation and model evaluation.
-- Full-stack software architecture, automated testing and accessible interfaces.
+- **Computer science:** algorithms, data structures and CS50x as my next course goal.
+- **AI engineering:** retrieval-augmented generation, machine learning foundations and model evaluation.
+- **Software engineering:** backend architecture, automated testing and accessible UI development.
 
 ---
 
 <div align="center">
 
-**Let's build something useful.**
+### Let's build something useful together.
 
-[LinkedIn](https://www.linkedin.com/in/damilola-olarewaju-) · [Email](mailto:damiola09054@gmail.com) · [CodeWithDami Academy](https://codewithdami.base44.app/)
+Available for junior developer opportunities, internships and freelance collaborations in Lagos or remotely.
+
+[Email me](mailto:damiola09054@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/damilola-olarewaju-) · [View GitHub activity](https://github.com/DamilolaOlarewaju)
 
 </div>

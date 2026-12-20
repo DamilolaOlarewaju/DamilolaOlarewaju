@@ -76,7 +76,7 @@ My coding academy's public website, showcasing practical courses and supporting 
 
 [Visit academy](https://codewithdami.base44.app/)
 
-### More open-source portfolio work
+### More public portfolio work
 
 - **[MindClone](https://github.com/DamilolaOlarewaju/mindclone)** — Personal knowledge assistant with retrieval-augmented generation, Gemini and Supabase pgvector.
 - **[StudyBudy](https://github.com/DamilolaOlarewaju/StudyBudy)** — Android academic tutor prototype using Kotlin, Jetpack Compose and Room.

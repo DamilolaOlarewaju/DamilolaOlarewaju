@@ -8,9 +8,9 @@
 [![Harvard CS50P](https://img.shields.io/badge/Harvard_CS50P-Certificate-A51C30?style=flat-square)](https://cs50.harvard.edu/certificates/8c1172d1-a9c9-41be-ac67-d5a30de7b9b5)
 
 I build responsive websites, Python applications and AI-enabled prototypes.<br>
-**Open to junior software development roles, internships and freelance projects.**
+**Open to junior frontend/software development roles, WordPress projects and freelance landing pages.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-me-tau-flax.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://damilola-olarewaju.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damilola-olarewaju-)
 [![CodeWithDami Academy](https://img.shields.io/badge/Academy-0F766E?style=for-the-badge)](https://codewithdami.base44.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:damiola09054@gmail.com)
@@ -44,7 +44,7 @@ Helps students compare internship requirements against CV and project evidence, 
 
 - Reproducible guided demo and documented experimental OpenAI integration.
 - Documented suite with 13 named product/provider/route test cases and four passing production browser checks; lint, type checking and production build also passed in the October 2026 validation.
-- [Repository](https://github.com/DamilolaOlarewaju/opportunitygap) · [Validation evidence](https://github.com/DamilolaOlarewaju/opportunitygap/blob/main/VALIDATION.md)
+- [Live guided demo](https://opportunitygap.vercel.app) · [Repository](https://github.com/DamilolaOlarewaju/opportunitygap) · [Validation evidence](https://github.com/DamilolaOlarewaju/opportunitygap/blob/main/VALIDATION.md)
 
 `Next.js` · `React` · `TypeScript` · `Playwright` · `OpenAI Codex`
 
@@ -52,7 +52,7 @@ Helps students compare internship requirements against CV and project evidence, 
 
 **Frontend · Responsive SaaS marketing website**
 
-A polished portfolio project presenting a software product through reusable React components, consistent visual hierarchy and clear calls to action.
+A fictional SaaS marketing site with a working client-side task workspace, search, filters, pricing toggle and a simulated planning assistant. No real billing, accounts or AI service.
 
 [Live website](https://flowpilot-dami.vercel.app)
 
@@ -132,7 +132,9 @@ Technologies used in my projects or areas of active learning.
 
 ### Let's build something useful together.
 
-Available for junior developer opportunities, internships and freelance collaborations in Lagos or remotely.
+Available for junior developer opportunities and freelance responsive websites, landing pages and website improvements in Lagos or remotely.
+
+**[View my current portfolio and résumé](https://damilola-olarewaju.vercel.app)**
 
 [Email me](mailto:damiola09054@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/damilola-olarewaju-) · [View GitHub activity](https://github.com/DamilolaOlarewaju)
 

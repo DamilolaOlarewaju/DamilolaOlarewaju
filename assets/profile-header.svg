@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-labelledby="title desc">
+  <title id="title">Damilola Olarewaju — Software Developer and Coding Educator</title>
+  <desc id="desc">Dark navy personalized developer banner with mint accents and a gently moving code-inspired graphic.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07121f"/>
+      <stop offset="1" stop-color="#101f32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#7ba3bc" stroke-opacity=".09"/>
+    </pattern>
+    <style>
+      .float { animation: drift 5s ease-in-out infinite; }
+      @keyframes drift { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      @media (prefers-reduced-motion: reduce) { .float { animation: none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="958" height="194" rx="18" fill="url(#bg)" stroke="#294257"/>
+  <rect x="1" y="1" width="958" height="194" rx="18" fill="url(#grid)"/>
+  <rect x="39" y="38" width="4" height="120" rx="2" fill="url(#accent)"/>
+  <text x="65" y="88" fill="#f0f7ff" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="48" letter-spacing="-1.4">Damilola Olarewaju</text>
+  <text x="67" y="122" fill="#a8c4d5" font-family="Segoe UI, Arial, sans-serif" font-size="21">Software Developer · Coding Educator</text>
+  <text x="67" y="150" fill="#5eead4" font-family="ui-monospace, Consolas, monospace" font-size="15">Lagos, Nigeria  /  B.Sc. Computer Science</text>
+  <g class="float">
+    <rect x="752" y="47" width="143" height="102" rx="14" fill="#0a1828" stroke="#385365"/>
+    <path d="M785 82l-16 15 16 15m77-30 16 15-16 15" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M835 78l-20 40" stroke="#60a5fa" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="766" cy="59" r="3" fill="#2dd4bf"/>
+    <circle cx="777" cy="59" r="3" fill="#60a5fa" opacity=".8"/>
+  </g>
+</svg>
